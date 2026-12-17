@@ -44,7 +44,7 @@
   return String(ticket.title).toLowerCase().includes(search)
     || String(ticket.description).toLowerCase().includes(search);
   ```
-- **RED / GREEN:** `docs/evidence/red-jest.log` (U-11, U-13, I-06) и `docs/evidence/red-e2e.log` (E-04) → `docs/evidence/green-jest.log`, `docs/evidence/green-e2e.log`.
+- **RED / GREEN:** `docs/evidence/red-jest.log` (U-11, U-13, I-06) и `docs/evidence/red-e2e.log` (E-04) → `docs/evidence/green-jest.log`, `docs/evidence/green-e2e.log`. В первом RED-прогоне E-04 использовалось слово «сеть», не являющееся подстрокой «сети»; после уточнения данных на «СЕТ» исходный код также давал 0 из-за регистрозависимости.
 
 ## D-03. Заявки сортируются от низкого приоритета к высокому
 
