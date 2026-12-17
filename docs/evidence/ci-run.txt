@@ -1,0 +1,28 @@
+﻿Workflow: HelpDesk autotests
+Run: https://github.com/DavGaloyan/practice4-helpdesk/actions/runs/49946262237
+Commit: 3889b6ac879b425351d03fc15ba3fce9a7dff453
+Status: completed, conclusion: success
+Created: 2026-12-17T00:57:56Z, updated: 2026-12-17T00:58:41Z
+
+Job: Unit + Integration (Jest) — completed / success
+URL: https://github.com/DavGaloyan/practice4-helpdesk/actions/runs/49946262237/job/153946639764
+  [success] Set up job
+  [success] Run actions/checkout@v4
+  [success] Run actions/setup-node@v4
+  [success] Install dependencies
+  [success] Unit and integration tests with coverage
+  [success] Post Run actions/setup-node@v4
+  [success] Post Run actions/checkout@v4
+  [success] Complete job
+
+Job: E2E (Cypress) — completed / success
+URL: https://github.com/DavGaloyan/practice4-helpdesk/actions/runs/49946262237/job/153946640193
+  [success] Set up job
+  [success] Run actions/checkout@v4
+  [success] Run actions/setup-node@v4
+  [success] Install dependencies
+  [success] Start test server, wait for /api/health, run E2E
+  [skipped] Upload E2E artifacts
+  [success] Post Run actions/setup-node@v4
+  [success] Post Run actions/checkout@v4
+  [success] Complete job

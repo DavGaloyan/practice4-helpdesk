@@ -38,4 +38,10 @@ npm run e2e
 
 ## Статус удалённого pipeline
 
-Workflow готов к запуску в GitHub. После публикации репозитория и push в ветку `main` зелёная сборка будет доступна на вкладке **Actions → HelpDesk autotests**. Ссылка на конкретный запуск добавляется после выполнения push.
+Запуск для commit `3889b6ac879b425351d03fc15ba3fce9a7dff453`: **success**.
+
+- Run URL: https://github.com/DavGaloyan/practice4-helpdesk/actions/runs/49946262237
+- Job `Unit + Integration (Jest)` — success.
+- Job `E2E (Cypress)` — success; шаг `Start test server, wait for /api/health, run E2E` прошёл, значит тестовый сервер автоматически поднялся и `/api/health` ответил до запуска тестов.
+
+Выжимка по шагам сохранена в `docs/evidence/ci-run.txt`.
