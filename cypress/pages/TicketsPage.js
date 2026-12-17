@@ -1,0 +1,41 @@
+export class TicketsPage {
+  open() {
+    cy.visit('/');
+  }
+
+  items() {
+    return cy.get('[data-testid="ticket-item"]');
+  }
+
+  itemByTitle(title) {
+    return cy.contains('[data-testid="ticket-item"]', title);
+  }
+
+  count() {
+    return cy.get('[data-testid="ticket-count"]');
+  }
+
+  searchFor(text) {
+    cy.get('[data-testid="search"]').clear().type(text);
+  }
+
+  setStatus(status) {
+    cy.get('[data-testid="status-filter"]').select(status);
+  }
+
+  setCategory(category) {
+    cy.get('[data-testid="category-filter"]').select(category);
+  }
+
+  setPriority(priority) {
+    cy.get('[data-testid="priority-filter"]').select(priority);
+  }
+
+  statusOf(title) {
+    return this.itemByTitle(title).find('.ticket-meta span').last();
+  }
+
+  clickStatusAction(title, label) {
+    this.itemByTitle(title).contains('button', label).click();
+  }
+}

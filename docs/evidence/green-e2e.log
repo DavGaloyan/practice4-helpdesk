@@ -1,0 +1,76 @@
+
+> isit4-autotest-helpdesk-lab@1.0.0 e2e
+> cypress run
+
+
+Warning: The allowCypressEnv configuration option is enabled. This allows any browser code to read values from Cypress.env(). This is insecure and will be removed in a future major version.
+
+1. Replace Cypress.env() calls with cy.env() (for sensitive values) or Cypress.expose() (for public configuration)
+2. Set allowCypressEnv: false in your Cypress configuration to disable Cypress.env()
+
+Learn more: https://on.cypress.io/cypress-env-migration
+
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        15.21.2                                                                        │
+  │ Browser:        Electron 138 (headless)                                                        │
+  │ Node Version:   v25.2.1 (C:\Program Files\nodejs\node.exe)                                     │
+  │ Specs:          1 found (tickets.cy.js)                                                        │
+  │ Searched:       cypress/e2e/**/*.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  tickets.cy.js                                                                   (1 of 1)
+
+
+  HelpDesk — E2E-сценарии
+    √ E-01 показывает четыре исходные заявки (2101ms)
+    √ E-02 создаёт заявку через форму и показывает её в реестре (1896ms)
+    √ E-03 не создаёт заявку с короткой темой и показывает ошибку (1581ms)
+    √ E-04 ищет и комбинирует фильтры status + category (814ms)
+    √ E-05 переводит заявку в работу и завершает её через интерфейс (423ms)
+    √ E-06 отображает пользовательскую разметку как обычный текст (1773ms)
+    √ E-07 фильтрует заявки по приоритету (TDD-функция) (803ms)
+
+
+  7 passing (10s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        7                                                                                │
+  │ Passing:      7                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     9 seconds                                                                        │
+  │ Spec Ran:     tickets.cy.js                                                                    │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  C:\Documents\Проект по умолчанию\practice4-helpdesk\cypress\screenshots\tickets.     (1000x660)
+     cy.js\helpdesk-main.png                                                                        
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  tickets.cy.js                            00:09        7        7        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        00:09        7        7        -        -        -  
+
